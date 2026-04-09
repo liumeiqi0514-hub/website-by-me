@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eleanor Liu - 个人介绍</title>
+  <style>
+    :root {
+      --bg: #2f2f2f;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --tag-bg: #e5e7eb;
+      --button: #7c3aed;
+      --button-hover: #6d28d9;
+      --card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px;
+    }
+
+    .page {
+      width: min(980px, 100%);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .card {
+      width: min(680px, 100%);
+      background: var(--card);
+      border-radius: 16px;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: nowrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .tag {
+      font-size: 0.92rem;
+      background: var(--tag-bg);
+      color: #374151;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--button);
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      background: var(--button-hover);
+      transform: translateY(-1px);
+    }
+
+    .contact-btn:active {
+      transform: translateY(0);
+    }
+
+    .works {
+      width: min(980px, 100%);
+    }
+
+    .works-title {
+      color: #e5e7eb;
+      font-size: 1.2rem;
+      text-align: center;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .work-card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .work-card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+
+    .work-card p {
+      font-size: 0.92rem;
+      color: #4b5563;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 860px) {
+      .works-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="card">
+      <h1>你好，我是产品练习生Eleanor Liu</h1>
+      <p class="intro">
+        我是一名热爱设计和前端开发的创作者，专注于打造简洁、易用且有温度的数字体验。
+      </p>
+      <div class="skills" aria-label="技能标签">
+        <span class="tag">前端开发</span>
+        <span class="tag">UI 设计</span>
+        <span class="tag">内容创作</span>
+      </div>
+      <a class="contact-btn" href="mailto:eleanor@example.com">联系我</a>
+    </main>
+
+    <section class="works" aria-label="作品展示">
+      <h2 class="works-title">我的作品</h2>
+      <div class="works-grid">
+        <article class="work-card">
+          <h3>作品一：落地页设计</h3>
+          <p>为活动项目设计并实现高转化落地页，提升了用户停留时长和点击率。</p>
+        </article>
+        <article class="work-card">
+          <h3>作品二：产品原型</h3>
+          <p>完成从需求梳理到原型交互的全流程，帮助团队快速验证核心功能方案。</p>
+        </article>
+        <article class="work-card">
+          <h3>作品三：内容专题页</h3>
+          <p>结合视觉与信息架构优化专题内容展示，增强页面可读性和品牌一致性。</p>
+        </article>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
